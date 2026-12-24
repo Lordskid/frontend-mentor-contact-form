@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Contact Form
 
-## Getting Started
+A responsive and accessible contact form built with Next.js, React, TypeScript and Tailwind CSS.
 
-First, run the development server:
+Features
 
-```bash
+* First name and last name inputs.
+* Email validation.
+* Query type selection.
+* Message textarea.
+* Consent checkbox.
+* Inline validation error messages.
+* Success message after valid submission.
+* Accessible labels and ARIA attributes.
+* Responsive layout.
+
+Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* ESLint
+* Prettier
+
+Getting Started
+
+Clone the repository:
+
+git clone https://github.com/Lordskid/frontend-monitor-contactForm.git
+
+Navigate into the project:
+
+cd frontend-monitor-contactForm
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Technical Decisions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* React useState manages form data, validation errors and submission status.
+* TypeScript interfaces define the structure of form data and validation errors.
+* Controlled inputs keep form values synchronised with React state.
+* Custom validation displays field-specific error messages.
+* ARIA attributes improve accessibility for users of assistive technologies.
+* Tailwind CSS handles the styling and responsive layout.
 
-## Learn More
+Bugs and Fixes
 
-To learn more about Next.js, take a look at the following resources:
+* Fixed React state placement and component structure.
+* Resolved TypeScript errors involving form data and validation errors.
+* Corrected form submission handling.
+* Implemented conditional rendering for validation errors and success feedback.
+* Added accessibility attributes to form fields.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Future Improvements
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Add automated tests.
+* Improve form reset behaviour after successful submission.
+* Explore backend integration after completing JavaScript and frontend fundamentals.
 
-## Deploy on Vercel
+Validation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project passed the following checks:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Prettier formatting.
+* ESLint.
+* TypeScript checks.
+* Next.js production build.
