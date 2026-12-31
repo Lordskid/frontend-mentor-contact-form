@@ -1,5 +1,5 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useState, FormEvent} from "react";
 
 interface ContactFormData {
   firstName: string;
@@ -103,16 +103,16 @@ export default function ContactForm() {
               )}
             </div>
             <div className="flex flex-col">
-              <label htmlFor="lname">Last Name</label>
+              <label htmlFor="lastName">Last Name</label>
               <input
-                type="email"
-                id="email"
-                name="email"
+                type="text"
+                id="lastName"
+                name="lastName"
                 placeholder="Please enter your email"
                 aria-invalid={Boolean(errors.email)}
                 aria-describedby={errors.email ? "email-error" : undefined}
                 className="w-full rounded-lg border border-gray-300 px-5 py-2"
-                value={formData.email}
+                value={formData.lastName}
                 onChange={(e) =>
                   setFormData((prev) => ({
                     ...prev,
